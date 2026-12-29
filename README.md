@@ -1,34 +1,36 @@
-# tic-tac-toe
+<h1 align="center">Cerito Cruz</h1>
 
-## Proyecto reto del cerito o cruz de Andy Clemente Gago G31 Facultad de Ingeniería Informática
+<p align="center">Tres en raya con Vue 3</p>
 
-This template should help get you started developing with Vue 3 in Vite.
+<p align="center">
+  <a href="https://cerito-cruz-ktvq.vercel.app"><b>Jugar</b></a>
+</p>
 
-## Recommended IDE Setup
+El juego de tres en raya hecho con Vue 3 y Vite. Fue un proyecto de la asignatura de programación web en la Facultad de Ingeniería Informática de la CUJAE (grupo G31).
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Ejecutar
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
 npm install
+npm run dev      # desarrollo
+npm run build    # producción
 ```
 
-### Compile and Hot-Reload for Development
+## Estructura
 
-```sh
-npm run dev
+```
+src/
+├── components/
+│   ├── GameBoard.vue   # Partida
+│   ├── Board.vue       # Tablero
+│   └── Square.vue      # Casilla
+├── router/             # Rutas
+└── utils/helpers.js    # Funciones de apoyo
 ```
 
-### Compile and Minify for Production
+---
 
-```sh
-npm run build
-```
-
-
-### Enlace: [https://vercel.com/andycg03s-projects/cerito-cruz-andycg/AVpDxc4xbxmpYmsYyzyHQgcque12](https://vercel.com/andycg03s-projects/cerito-cruz-andycg/AVpDxc4xbxmpYmsYyzyHQgcque12)
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
